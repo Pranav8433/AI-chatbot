@@ -1,0 +1,106 @@
+/* Update your existing App.css with these values */
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  max-width: 500px;
+  margin: 20px auto;
+  border: 1px solid #333; /* Darker border */
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #121212; /* Deep dark background */
+  font-family: sans-serif;
+  color: #e0e0e0;
+}
+
+.chat-header {
+  background-color: #1f1f1f; /* Slightly lighter gray for header */
+  color: #ffffff;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.messages-list {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message-bubble {
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.message-bubble.user {
+  align-self: flex-end;
+  background-color: #007bff; /* Keep the blue accent */
+  color: white;
+  border-bottom-right-radius: 2px;
+}
+
+.message-bubble.bot {
+  align-self: flex-start;
+  background-color: #2c2c2e; /* Dark bubble for bot */
+  color: #e0e0e0;
+  border-bottom-left-radius: 2px;
+}
+
+.input-area {
+  display: flex;
+  padding: 15px;
+  background: #1f1f1f; /* Dark input section */
+  border-top: 1px solid #333;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  background-color: #2c2c2e; /* Dark input field */
+  border: 1px solid #444;
+  border-radius: 20px;
+  outline: none;
+  margin-right: 10px;
+  color: white; /* White text for typing */
+}
+
+.input-area input::placeholder {
+  color: #888;
+}
+
+.input-area button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-area button:hover {
+  background-color: #0056b3;
+}
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
